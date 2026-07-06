@@ -1,0 +1,549 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    height: 100%;
+    background: radial-gradient(ellipse at center, #2d1b4e 0%, #1a1c4b 30%, #0d1127 60%, #02040a 100%) !important;
+    background-attachment: fixed !important;
+}
+
+body {
+    color: #f4f7f5;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh;
+    background: transparent !important;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 20px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #3dceff 0%, #7b5ba6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 20px rgba(61, 206, 255, 0.3);
+    text-align: center;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #35c3e6;
+}
+
+/* Seção Sobre Nós */
+.section-sobre-nos {
+    width: 100%;
+    max-width: 1000px;
+    margin: 60px auto 40px;
+    padding: 40px;
+    background: linear-gradient(135deg, rgba(45, 27, 78, 0.3) 0%, rgba(26, 28, 75, 0.2) 100%);
+    border: 1px solid rgba(61, 206, 255, 0.2);
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(61, 206, 255, 0.1);
+}
+
+.conteudo-sobre {
+    color: #f4f7f5;
+}
+
+.conteudo-sobre h2 {
+    font-size: 2rem;
+    background: linear-gradient(135deg, #3dceff 0%, #7b5ba6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.conteudo-sobre h3 {
+    font-size: 1.3rem;
+    color: #3dceff;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 10px rgba(61, 206, 255, 0.2);
+}
+
+.conteudo-sobre p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #e0e0e0;
+    text-align: justify;
+}
+
+.conteudo-sobre strong {
+    color: #3dceff;
+    font-weight: 600;
+}
+
+.conteudo-sobre em {
+    color: #7b5ba6;
+    font-style: italic;
+}
+
+.lista-oferecimentos {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.lista-oferecimentos li {
+    padding: 12px 0;
+    padding-left: 30px;
+    position: relative;
+    color: #e0e0e0;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.lista-oferecimentos li::before {
+    content: '⭐';
+    position: absolute;
+    left: 0;
+    color: #3dceff;
+}
+
+
+.container-principal {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+
+.card {
+    background: linear-gradient(135deg, rgba(45, 27, 78, 0.4) 0%, rgba(26, 28, 75, 0.2) 100%);
+    border: 1px solid rgba(61, 206, 255, 0.3);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 20px rgba(61, 206, 255, 0.1);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #3dceff;
+    box-shadow: 0 8px 30px rgba(61, 206, 255, 0.3), 0 0 30px rgba(61, 206, 255, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-link {
+    display: block;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.card-link:hover img {
+    transform: scale(1.05);
+}
+
+.curiosidade-link {
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.curiosidade-link h4 {
+    color: #3dceff;
+    transition: text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.curiosidade-link:hover h4 {
+    text-shadow: 0 0 15px rgba(61, 206, 255, 0.6);
+    transform: scale(1.05);
+}
+
+.card h3 {
+    padding: 15px 15px 5px 15px;
+    background: linear-gradient(135deg, #3dceff 0%, #7b5ba6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.card p {
+    padding: 0 15px 15px 15px;
+    font-size: 0.9rem;
+    color: #ccc;
+    text-align: center;
+}
+
+
+.aside-flex {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: fit-content;
+    text-align: center;
+}
+
+.aside-flex h2 {
+    color: #fff;
+    font-size: 1.4rem;
+    border-bottom: 2px solid rgba(53, 195, 230, 0.3);
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.item-curiosidade {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #35c3e6;
+    text-align: center;
+}
+
+.item-curiosidade h4 {
+    color: #35c3e6;
+    margin-bottom: 5px;
+}
+
+
+.section-contato {
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.section-contato h2 {
+    color: #fff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-universo-das-estrelas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo label {
+    text-align: center;
+}
+
+.campo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ccc;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, rgba(45, 27, 78, 0.4), rgba(13, 17, 39, 0.4));
+    border: 1px solid rgba(61, 206, 255, 0.2);
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #fff;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #3dceff;
+    box-shadow: 0 0 15px rgba(61, 206, 255, 0.4), inset 0 0 10px rgba(61, 206, 255, 0.1);
+}
+
+
+select option {
+    background-color: #161A36;
+    color: #fff;
+}
+
+.campo-checkbox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.campo-checkbox input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.btn-enviar {
+    background: linear-gradient(135deg, #3dceff 0%, #7b5ba6 100%);
+    color: #030712;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    box-shadow: 0 0 15px rgba(61, 206, 255, 0.3);
+}
+
+.btn-enviar:hover {
+    background: linear-gradient(135deg, #7b5ba6 0%, #3dceff 100%);
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(61, 206, 255, 0.6);
+}
+
+.btn-enviar:disabled {
+    cursor: not-allowed;
+    opacity: 0.9;
+}
+
+
+.footer-colunas {
+    width: 100%;
+    max-width: 1200px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ccc;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.coluna {
+    flex: 1;
+    text-align: center;
+}
+
+.coluna h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(53, 195, 230, 0.3);
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+.sociais-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sociais-links a {
+    color: #3dceff;
+    text-decoration: none;
+    transition: color 0.2s, text-shadow 0.2s;
+}
+
+.sociais-links a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px rgba(61, 206, 255, 0.5);
+}
+
+/* Animações de brilho noturno */
+@keyframes brilho-noite {
+    0%, 100% {
+        box-shadow: 0 0 10px rgba(61, 206, 255, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(61, 206, 255, 0.6);
+    }
+}
+
+@keyframes pulsador {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.card {
+    animation: brilho-noite 3s ease-in-out infinite;
+}
+
+.logo h1 {
+    animation: pulsador 2s ease-in-out infinite;
+}
+
+/* Decorações nos cantos da tela */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 200px;
+    background: url('20182509_nasa_espiral.jpg') center/cover;
+    opacity: 0.15;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(2px);
+    animation: flutuador 6s ease-in-out infinite;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 200px;
+    height: 200px;
+    background: url('universo.jpg') center/cover;
+    opacity: 0.15;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(2px);
+    animation: flutuador 8s ease-in-out infinite reverse;
+}
+
+/* Decoração no canto inferior esquerdo */
+html::before {
+    content: '';
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 180px;
+    height: 180px;
+    background: url('Andromedra a olho nu.webp') center/cover;
+    opacity: 0.12;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(2px);
+    animation: flutuador 7s ease-in-out infinite;
+}
+
+/* Decoração no canto superior direito */
+html::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 180px;
+    height: 180px;
+    background: url('350-ch-martín-figura-3.jpg') center/cover;
+    opacity: 0.12;
+    z-index: -1;
+    border-radius: 50%;
+    filter: blur(2px);
+    animation: flutuador 9s ease-in-out infinite reverse;
+}
+
+@keyframes flutuador {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    50% {
+        transform: translate(20px, -20px);
+    }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        justify-content: center;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+    }
+
+    .container-principal {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-duplo {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-colunas {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .coluna h3 {
+        padding-bottom: 10px;
+    }
+}
